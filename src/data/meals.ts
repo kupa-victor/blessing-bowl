@@ -1,0 +1,38 @@
+import { Meal } from '../types';
+
+export const MEALS: Meal[] = [
+  // Pasta & Noodles
+  { id: '1', name: 'Indomie with sardine & vegetables', category: 'Pasta & Noodles', cost: 1200, time: 10, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1627662236973-4fda835811f6?auto=format&fit=crop&q=80&w=400', ingredients: ['Indomie', 'Sardine', 'Cabbage', 'Onions', 'Chili'] },
+  { id: '2', name: 'Stir-fry noodles with cabbage & carrots', category: 'Pasta & Noodles', cost: 1000, time: 15, nutrients: { carb: 'High', protein: 'Low', vitamin: 'High' }, image: 'https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&q=80&w=400', ingredients: ['Noodles', 'Soy sauce', 'Cabbage', 'Carrots', 'Ginger'] },
+  { id: '3', name: 'Macaroni jollof', category: 'Pasta & Noodles', cost: 1500, time: 25, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&q=80&w=400', ingredients: ['Macaroni', 'Tomato paste', 'Pepper', 'Onions', 'Spice'] },
+  { id: '4', name: 'Macaroni & egg sauce', category: 'Pasta & Noodles', cost: 1400, time: 20, nutrients: { carb: 'High', protein: 'High', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1608219990948-28315ea885bb?auto=format&fit=crop&q=80&w=400', ingredients: ['Macaroni', 'Eggs', 'Vegetable oil', 'Onions', 'Tomatoes'] },
+  { id: '5', name: 'Jollof Spaghetti', category: 'Pasta & Noodles', cost: 1600, time: 30, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1516100882582-76c9a59b39ce?auto=format&fit=crop&q=80&w=400', ingredients: ['Spaghetti', 'Chicken stock', 'Tomato paste', 'Red pepper', 'Thyme'] },
+  
+  // Rice
+  { id: '6', name: 'Rice and chicken / beef Stew', category: 'Rice', cost: 2500, time: 45, nutrients: { carb: 'High', protein: 'High', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1512058560366-cd242d4533ee?auto=format&fit=crop&q=80&w=400', ingredients: ['Rice', 'Chicken/Beef', 'Tomato puree', 'Pepper', 'Curry'] },
+  { id: '7', name: 'Rice and vegetables stew', category: 'Rice', cost: 1200, time: 30, nutrients: { carb: 'High', protein: 'Low', vitamin: 'High' }, image: 'https://images.unsplash.com/photo-1534080564607-c9275122995f?auto=format&fit=crop&q=80&w=400', ingredients: ['Rice', 'Spinach', 'Tomatoes', 'Red oil', 'Crayfish'] },
+  { id: '8', name: 'Coconut rice', category: 'Rice', cost: 1800, time: 40, nutrients: { carb: 'High', protein: 'Low', vitamin: 'Medium' }, image: 'https://images.unsplash.com/photo-1536304993881-ff6e9ecdee3d?auto=format&fit=crop&q=80&w=400', ingredients: ['Rice', 'Coconut milk', 'Shrimps', 'Green peas', 'Carrots'] },
+  { id: '9', name: 'Jollof rice', category: 'Rice', cost: 2000, time: 50, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&q=80&w=400', ingredients: ['Rice', 'Tomato mix', 'Stock cubes', 'Bay leaf', 'Butter'] },
+
+  // Soups & Swallow
+  { id: '10', name: 'Okra soup & swallow', category: 'Soups', cost: 1800, time: 35, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'High' }, image: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&q=80&w=400', ingredients: ['Okra', 'Beef', 'Palm oil', 'Fish', 'Pounded yam'] },
+  { id: '11', name: 'Egusi soup & Akpu', category: 'Soups', cost: 2200, time: 40, nutrients: { carb: 'High', protein: 'High', vitamin: 'Medium' }, image: 'https://images.unsplash.com/photo-1598515214211-1234b63b27b3?auto=format&fit=crop&q=80&w=400', ingredients: ['Egusi melon', 'Bitter leaf', 'Meat', 'Akpu', 'Palm oil'] },
+  { id: '12', name: 'Amala and Ewedu', category: 'Soups', cost: 1500, time: 30, nutrients: { carb: 'High', protein: 'Low', vitamin: 'High' }, image: 'https://images.unsplash.com/photo-1618449840665-9ed506d73a34?auto=format&fit=crop&q=80&w=400', ingredients: ['Elubo (Yam flour)', 'Ewedu leaves', 'Gbegiri beans', 'Stew'] },
+  { id: '17', name: 'Fisherman soup (Student Edition)', category: 'Soups', cost: 3500, time: 40, nutrients: { carb: 'Low', protein: 'Very High', vitamin: 'Medium' }, image: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&q=80&w=400', ingredients: ['Fish', 'Periwinkle', 'Palm oil', 'Oziza leaf', 'Fresh pepper'] },
+  { id: '18', name: 'Afang Soup & Yellow Garri', category: 'Soups', cost: 2800, time: 45, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'High' }, image: 'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&q=80&w=400', ingredients: ['Afang leaf', 'Waterleaf', 'Crayfish', 'Yellow garri', 'Meat'] },
+
+  // Yam & Potato
+  { id: '19', name: 'Yam and egg sauce', category: 'Yam & Potato', cost: 1200, time: 25, nutrients: { carb: 'High', protein: 'High', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1614749454170-df83be1219b1?auto=format&fit=crop&q=80&w=400', ingredients: ['Yam', 'Eggs', 'Tomatoes', 'Vegetable oil', 'Onions'] },
+  { id: '20', name: 'Sweet Potato and egg sauce', category: 'Yam & Potato', cost: 1000, time: 20, nutrients: { carb: 'High', protein: 'High', vitamin: 'Medium' }, image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=400', ingredients: ['Sweet Potato', 'Eggs', 'Pepper', 'Vegetable oil'] },
+  { id: '21', name: 'Boiled yam & palm oil', category: 'Yam & Potato', cost: 800, time: 20, nutrients: { carb: 'High', protein: 'Low', vitamin: 'Medium' }, image: 'https://images.unsplash.com/photo-1589135303429-1a7698a3e0be?auto=format&fit=crop&q=80&w=400', ingredients: ['Yam', 'Palm oil', 'Onions', 'Salt', 'Pepper'] },
+  
+  // Beans
+  { id: '22', name: 'Fried beans and bread', category: 'Beans', cost: 1400, time: 45, nutrients: { carb: 'High', protein: 'High', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1598214886806-c87b84b7098b?auto=format&fit=crop&q=80&w=400', ingredients: ['Beans', 'Bread', 'Vegetable oil', 'Onions', 'Pepper'] },
+  { id: '23', name: 'Beans & Garri (The classic)', category: 'Beans', cost: 600, time: 40, nutrients: { carb: 'High', protein: 'Medium', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1547592115-85974a2b3749?auto=format&fit=crop&q=80&w=400', ingredients: ['Beans', 'Garri', 'Sugar', 'Palm oil', 'Salt'] },
+  { id: '24', name: 'Akara & bread', category: 'Beans', cost: 1000, time: 25, nutrients: { carb: 'High', protein: 'High', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&q=80&w=400', ingredients: ['Beans', 'Bread', 'Vegetable oil', 'Onions', 'Pepper'] },
+
+  // Breakfast
+  { id: '25', name: 'Indomie & Boiled Eggs', category: 'Breakfast & Easy', cost: 1300, time: 12, nutrients: { carb: 'High', protein: 'High', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&q=80&w=400', ingredients: ['Indomie', 'Eggs', 'Spice', 'Water'] },
+  { id: '26', name: 'Custard & Milk', category: 'Breakfast & Easy', cost: 700, time: 5, nutrients: { carb: 'High', protein: 'Low', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1579739505494-0677a3dfc785?auto=format&fit=crop&q=80&w=400', ingredients: ['Custard powder', 'Milk', 'Sugar', 'Hot water'] },
+  { id: '27', name: 'Yogurt & bread', category: 'Breakfast & Easy', cost: 1500, time: 2, nutrients: { carb: 'High', protein: 'Low', vitamin: 'Low' }, image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=400', ingredients: ['Yogurt', 'Bread'] }
+];
